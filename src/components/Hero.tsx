@@ -127,6 +127,10 @@ export default function Hero() {
                     alt={p.alt}
                     fill
                     sizes="(max-width: 62rem) 80vw, 27rem"
+                    // Served as-is at its clean path (/harsh-v-singh-...webp)
+                    // rather than through /_next/image, so image search sees
+                    // the descriptive filename. The files are already small webp.
+                    unoptimized
                     // Only the first frame is the LCP candidate; the others
                     // still load eagerly so the first swap never shows a gap.
                     priority={i === 0}
