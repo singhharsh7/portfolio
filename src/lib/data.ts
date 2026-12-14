@@ -415,8 +415,10 @@ export const writing: Column[] = [
   },
 ];
 
-// "The Weekly Perspective" - the newest entry is listed first and is the one
-// shown under the Substack / Medium cards. Add each week's piece to the top.
+// "The Weekly Perspective" - the slider under the Substack / Medium cards.
+// It opens on the first entry, so add each week's piece to the top.
+export const PERSPECTIVE_INTERVAL = 12000; // ms each piece stays up
+export const PERSPECTIVE_TOUCH_HOLD = 30000; // ms it waits after a touch
 export type Perspective = {
   title: string;
   /** Cover art, 4:3, in public/dispatches/. Kept on file; not shown on the page. */
@@ -426,6 +428,14 @@ export type Perspective = {
   paragraphs: string[];
 };
 export const perspectives: Perspective[] = [
+  {
+    title: "How AI Search Is Changing SEO and Website Traffic in 2027",
+    paragraphs: [
+      "When AI search engines answer queries directly on the results page, top-of-funnel website traffic drops, yet your brand's actual influence is decided before a prospect ever clicks ([Similarweb, 2026](https://aisearch.similarweb.com/blog/zero-click-marketing/)). With 68% of Google searches reportedly ending without a website visit, zero-click searches are changing how buyers discover brands and form their shortlists inside AI-generated summaries.",
+      "This shifts your website's job from a digital storefront to a trusted reference source. If AI models cannot clearly read your facts, verify your expertise across reputable third-party sites, or connect your brand to a buyer's problem, your AI search visibility suffers, and you risk being left out of the recommendation entirely.",
+      "To stay visible in generative search, brands must move beyond traditional keyword rankings and embrace Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO). That means publishing clear, structured information and building genuine industry credibility. You may get fewer total clicks, but visitors arriving through AI search can be more qualified because they've already encountered your brand and its expertise before reaching your website.",
+    ],
+  },
   {
     title: "AI Is Making Everyone Faster. But Is It Making Us Smarter?",
     image: "/dispatches/ai-making-everyone-faster-harsh-v-singh.png",

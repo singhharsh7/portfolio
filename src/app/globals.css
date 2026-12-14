@@ -1436,7 +1436,8 @@ details.folder[open] > summary .sign {
   margin-top: -1rem;
   margin-bottom: 1rem;
 }
-.t-nav button {
+.t-nav button,
+.perspective-nav button {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: var(--pill);
@@ -1448,7 +1449,8 @@ details.folder[open] > summary .sign {
   cursor: pointer;
   transition: all var(--dur-base) var(--ease);
 }
-.t-nav button:hover {
+.t-nav button:hover,
+.perspective-nav button:hover {
   border-color: var(--line-2);
   background: var(--wash);
 }
@@ -1471,20 +1473,38 @@ details.folder[open] > summary .sign {
   }
 }
 
-/* The Weekly Perspective - the latest piece, under the platform cards.
-   Text only, with the full piece shown in place. */
+/* The Weekly Perspective - a slider of full pieces, under the platform
+   cards. The padding sits on the slides, not the card, so text travels to
+   the card's edge and is clipped there rather than mid-air. The byline and
+   controls stay put underneath. */
 .perspective {
+  --pad: clamp(1.7rem, 3vw, 2.4rem);
   margin-top: 1.1rem;
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
-  padding: clamp(1.7rem, 3vw, 2.4rem);
   background: var(--card);
+  overflow: hidden;
+}
+.perspective-track {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.perspective-track::-webkit-scrollbar {
+  display: none;
 }
 .perspective-body {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  padding-block: 0.3rem;
+  padding: calc(var(--pad) + 0.3rem) var(--pad) 1.4rem;
 }
 .perspective-meta {
   display: flex;
@@ -1542,17 +1562,45 @@ details.folder[open] > summary .sign {
   outline-offset: 2px;
   border-radius: 2px;
 }
-.perspective-byline {
-  margin-top: 0.4rem;
-  padding-top: 1rem;
+.perspective-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-inline: var(--pad);
+  padding-block: 1rem calc(var(--pad) - 0.6rem);
   border-top: 1px solid var(--line);
+}
+.perspective-byline,
+.perspective-count {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-}
-.perspective-body .perspective-byline {
+  white-space: nowrap;
   color: var(--ink-2);
+}
+/* Grows, so when a phone drops it to its own row the count sits left and
+   the buttons right. */
+.perspective-nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+.perspective-count {
+  margin-right: 0.4rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 26rem) {
+  .perspective-nav {
+    flex-basis: 100%;
+  }
+  .perspective-count {
+    margin-right: auto;
+  }
 }
 .perspective-byline strong {
   color: var(--ink);
