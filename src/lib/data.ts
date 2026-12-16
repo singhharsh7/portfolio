@@ -15,7 +15,7 @@ export const site = {
   // The hero's standing bio, pipe-separated exactly as supplied.
   heroBio: [
     "Associate Director at Rang Digitech LLC",
-    "Worked with Rang Technologies, GoodFirms, Jindal, Times of India, and NewsX",
+    "Worked with Rang Technologies, OpenXcell, Kanan.Co, Brifly News, Jindal, Times of India, IB Times – SG Edition, and NewsX",
     "Formerly in Journalism & Corporate Communications",
   ],
   email: "singhharsh_7@yahoo.in",
@@ -77,7 +77,7 @@ export type Stat = {
 };
 export const stats: Stat[] = [
   {
-    figure: "9.5",
+    figure: "10.7",
     suffix: "+",
     label: "Years",
     note: "Newsroom to Associate Director",
@@ -889,7 +889,7 @@ export const contactPhoto = {
 export const aboutParas: string[] = [
   "Harsh V Singh spent his twenties chasing chief ministers for a quote and hospital corridors for a story. Today he runs global project delivery for Rang Digitech LLC, Associate Director since April 2026, based out of Piscataway, New Jersey, running his team day-to-day from Rang's Vadodara and Ahmedabad offices in Gujarat, leading delivery for a cross-functional team that manages client relationships and campaign execution across the US, UK, Canada, UAE, and India.",
   "Before any of that, he was a reporter, bylined stories for The Times of India, the International Business Times (Singapore Edition), NewsX and British Herald. Reporting that took him from hospital wards in Hyderabad to the floor of the Karnataka Vidhan Soudha, sitting across from sitting and former Chief Ministers, party spokespeople and civil servants to get the quote that mattered. That grounding, verify the fact, hit the deadline, say the complicated thing simply, still drives how he thinks about brand strategy and corporate communications now. Just aimed at a different kind of story.",
-  "Nine-plus years in, journalism and brand strategy still run on the same fuel: get the facts right, then make people care. He has interviewed sitting chief ministers, a former prime minister, Indian ambassadors, actors, singers, foreign MPs, Indian MLAs, MLCs and MPs, RTI commissioners, scholars, and Nobel laureate Kailash Satyarthi, and broken investigative stories that prompted government scrutiny.",
+  "Ten-plus years in, journalism and brand strategy still run on the same fuel: get the facts right, then make people care. He has interviewed sitting chief ministers, a former prime minister, Indian ambassadors, actors, singers, foreign MPs, Indian MLAs, MLCs and MPs, RTI commissioners, scholars, and Nobel laureate Kailash Satyarthi, and broken investigative stories that prompted government scrutiny.",
 ];
 
 export type Recognition = { title: string; context: string };

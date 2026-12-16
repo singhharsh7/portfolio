@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     type: "profile",
     title: "Harsh V Singh · Reporter turned brand & delivery leader",
     description:
-      "Get the facts right, then make people care. Nine years across the newsroom and the brand desk.",
+      "Get the facts right, then make people care. Ten-plus years across the newsroom and the brand desk.",
     url: site.url,
     siteName: "Harsh V Singh",
     locale: "en_US",

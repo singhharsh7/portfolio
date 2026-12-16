@@ -7,7 +7,7 @@ const bindSeparators = (s: string) => s.split(" · ").join(" · ");
 
 /**
  * The numbers strip. A description list rather than six loose divs, so a
- * screen reader hears "Years - 9.5+, newsroom to associate director" as one
+ * screen reader hears "Years - 10.7+, newsroom to associate director" as one
  * pairing instead of three unrelated fragments. The term has to lead in the
  * DOM; subgrid puts the figure back on top visually.
  */
